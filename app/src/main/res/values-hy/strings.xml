@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Excel հավելված</string>
+    <string name="file_actions" translatable="false">Ֆայլեր</string>
+    <string name="list_tools" translatable="false">Գործիքներ</string>
+    <string name="search_firm" translatable="false">Որոնել</string>
+    <string name="next" translatable="false">Հաջորդ</string>
+    <string name="clean" translatable="false">Մաքրել</string>
+    <string name="sort_alphabetically" translatable="false">Տեսակավորել</string>
+    <string name="showing_firms" translatable="false">Ցուցադրվում է %1$d կազմ.</string>
+    <string name="confirm_deletion_title" translatable="false">Հաստատել ջնջումը</string>
+    <string name="confirm_deletion_message" translatable="false">Ջնջե՞լ %1$d ընտրված կազմակերպություն:</string>
+    <string name="delete" translatable="false">Ջնջել</string>
+    <string name="cancel" translatable="false">Չեղարկել</string>
+    <string name="ok" translatable="false">Լավ</string>
+    <string name="permission_required_title" translatable="false">Թույլտվություն</string>
+    <string name="permission_required_message" translatable="false">Պահեստի թույլտվություն է պետք:</string>
+    <string name="unmerge" translatable="false">Անջատել</string>
+    <string name="select_name_to_unmerge" translatable="false">Ընտրեք անվանումը:</string>
+    <string name="set_as_base" translatable="false">Սահմանել որպես հիմք</string>
+    <string name="base" translatable="false">Հիմք</string>
+    <string name="merge" translatable="false">Միավորել</string>
+    <string name="merge_firms" translatable="false">Միավորում</string>
+    <string name="select_base_firm" translatable="false">Ընտրեք հիմնական կազմակերպություն:</string>
+    <string name="total_debt" translatable="false">Ընդհ. պարտք: %1$s</string>
+    <string name="total_paid" translatable="false">Ընդհ. վճարված: %1$s</string>
+    <string name="remaining" translatable="false">Մնացորդ: %1$s</string>
+    <string name="note_paid_without_expected" translatable="false">Վճարված է առանց պարտքի:</string>
+    <string name="tap_to_view_details" translatable="false">Սեղմեք ▼</string>
+    <string name="debts" translatable="false">Պարտքեր:</string>
+    <string name="payments" translatable="false">Վճարումներ:</string>
+    <string name="no_debt_entries" translatable="false">Գրառումներ չկան:</string>
+    <string name="filter_all" translatable="false">Բոլորը</string>
+    <string name="filter_paid_only" translatable="false">Վճարված</string>
+    <string name="filter_unpaid_only" translatable="false">Չվճարված</string>
+    <string name="expected" translatable="false">Սպասված</string>
+    <string name="paid" translatable="false">Վճարված</string>
+    <string name="firm_name" translatable="false">Կազմ.: %1$s</string>
+    <string name="filter" translatable="false">Զտել</string>
+    <string name="collapse" translatable="false">Փլուզել</string>
+    <string name="expand" translatable="false">Ընդլայնել</string>
+    <string name="selected" translatable="false">Ընտրված</string>
+    <string name="configure_file_columns" translatable="false">%1$s սյուների կարգավորում (0-ից)</string>
+    <string name="column_index_info" translatable="false">Մուտքագրեք սյունակի ինդեքսը (0-ից):</string>
+    <string name="firm_name_column" translatable="false">Անուն</string>
+    <string name="serial_id_column" translatable="false">ID</string>
+    <string name="amount_column" translatable="false">Գումար</string>
+    <string name="date_column" translatable="false">Ամսաթիվ</string>
+    <string name="hhv_column" translatable="false">HHV</string>
+    <string name="save_configuration" translatable="false">Պահպանել</string>
+    <string name="expected_accounts_file" translatable="false">ՍՊԱՍՎԱԾ</string>
+    <string name="paid_accounts_file" translatable="false">ՎՃԱՐՎԱԾ</string>
+    <string name="export_filtered_firms" translatable="false">Արտահանել</string>
+    <string name="exit_delete_mode" translatable="false">Ջնջումից դուրս գալ</string>
+    <string name="enter_delete_mode" translatable="false">Ջնջում</string>
+    <string name="exit_merge_mode" translatable="false">Միավորումից դուրս գալ</string>
+    <string name="enter_merge_mode" translatable="false">Միավորում</string>
+    <string name="language" translatable="false">Լեզու</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_armenian" translatable="false">Հայերեն</string>
+    <string name="expected_accounts_file_button" translatable="false">ՍՊԱՍՎԱԾ</string>
+    <string name="paid_accounts_file_button" translatable="false">ՎՃԱՐՎԱԾ</string>
+    <string name="export_filtered_firms_to_excel" translatable="false">Արտահանել</string>
+    <string name="hide">Թաքցնել ▲</string>
+    <string name="show">Ցուցադրել ▼</string>
+    <string name="deselect_all">Հանել բոլորը</string>
+    <string name="select_all">Ընտրել բոլորը</string>
+    <string name="delete_selected">Ջնջել ընտրվածները (%1$d)</string>
+    <string name="base_firm_name">Հիմնական կազմ.: %1$s</string>
+    <string name="firms_to_merge">Միավորելու համար: %1$d</string>
+    <string name="review_changes_before_saving">Վերանայել փոփոխությունները պահպանելուց առաջ</string>
+    <string name="firms_to_be_added_or_updated">Հետևյալ կազմակերպությունները կավելացվեն կամ կթարմացվեն:</string>
+    <string name="new_firms">Նոր կազմակերպություններ:</string>
+    <string name="updated_firms">Թարմացվող կազմակերպություններ:</string>
+    <string name="save_changes">Պահպանել փոփոխությունները</string>
+    <string name="unmerge_firm_title">Անջատել կազմակերպություն</string>
+    <string name="original_names_from_expected">Սկզբն. անուններ սպասվողից:</string>
+    <string name="original_names_from_paid">Սկզբն. անուններ վճարվածից:</string>
+</resources>
